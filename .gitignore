@@ -1,0 +1,6 @@
+venv/
+pycache/
+*.pyc
+bot.db
+config.py
+.env
